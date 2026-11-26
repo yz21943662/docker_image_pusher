@@ -1,2 +1,1 @@
-python:3.11-slim-bookworm
-python:3.11.13-slim-bookworm
+mcr.microsoft.com/playwright/python:v1.65.2-noble
