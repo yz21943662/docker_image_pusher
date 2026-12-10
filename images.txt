@@ -1,1 +1,3 @@
-mcr.microsoft.com/playwright/python:v1.65.2-noble
+ghcr.io/iflytek/skillhub-server:latest
+postgres:16-alpine
+ghcr.io/iflytek/skillhub-web:latest
