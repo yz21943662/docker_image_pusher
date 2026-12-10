@@ -1,3 +1,1 @@
-ghcr.io/iflytek/skillhub-server:latest
-postgres:16-alpine
-ghcr.io/iflytek/skillhub-web:latest
+ghcr.io/iflytek/skillhub-scanner:latest
